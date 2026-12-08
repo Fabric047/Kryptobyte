@@ -350,3 +350,62 @@ section[data-module="5"] { border-left-color: #000000; }
     75%  { border-color: white; }
     100% { border-color: black; }
 }
+
+/* --- WIDGET DESTACADO DE HUMORGEEK (OCUPA 2 ESPACIOS) --- */
+.social-link.humorgeek {
+    grid-column: 1 / -1; /* Ocupa las 2 columnas completas */
+    --brand: #00E5B0;
+    --brand-bg: linear-gradient(135deg, #091124 0%, #102542 100%);
+    background: #0A1328; /* Fondo oscuro de tu logo */
+    border: 1px solid #1e355e;
+    border-left: 4px solid #00F5A0;
+    color: #ffffff;
+    padding: 14px 18px;
+}
+
+.social-link.humorgeek .hg-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+}
+
+.social-link.humorgeek .hg-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+}
+
+.social-link.humorgeek .hg-title {
+    font-weight: 800;
+    font-size: 16px;
+    color: #ffffff;
+    letter-spacing: 0.3px;
+}
+
+.social-link.humorgeek .hg-accent {
+    background: linear-gradient(90deg, #00F5A0, #00D9F5);
+    -webkit-text-fill-color: transparent;
+}
+
+.social-link.humorgeek .hg-desc {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.social-link.humorgeek .social-name {
+    color: #00F5A0;
+    font-size: 14px;
+}
+
+/* Efecto Hover */
+.social-link.humorgeek:hover {
+    border-color: #00F5A0;
+    box-shadow: 0 8px 22px rgba(0, 245, 160, 0.3);
+}
+
+.social-link.humorgeek:hover .hg-icon {
+    transform: scale(1.12) rotate(-4deg);
+}
